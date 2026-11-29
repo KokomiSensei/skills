@@ -89,7 +89,7 @@
       "version": "ca01b87"
     },
     "codex-quota-aware": {
-      "commit": "ca01b8773bc4ca445ef8f7a12281ad9d6cd63f4f",
+      "commit": "fab5e0a6596963f24c3306f6f6c3557bdd4bb437",
       "file_hashes": {
         "SKILL.md": "sha256:abd151e647c6cd0cdbb3807365f626132666491879cd24f497055f90fc870585",
         "agents/openai.yaml": "sha256:d4a3e35bbf3cfd9640b71d84536b01f9f4b14417bffa3ef1d21d3ac63ea5c594",
@@ -97,11 +97,11 @@
       },
       "installed_at": "2026-10-17T14:40:05.383Z",
       "repo_url": "https://github.com/KokomiSensei/skills.git",
-      "source": "github.com/KokomiSensei/skills/skills/codex-usage-limit-aware",
-      "subdir": "skills/codex-usage-limit-aware",
+      "source": "github.com/KokomiSensei/skills/skills/codex-quota-aware",
+      "subdir": "skills/codex-quota-aware",
       "tree_hash": "1801ba2ebea6a0553cefcefb0a39f096008bd5ae",
       "type": "github-subdir",
-      "version": "ca01b87"
+      "version": "fab5e0a"
     },
     "diagnosing-bugs": {
       "commit": "49dd158d1076134a641b33efb035946536778336",
