@@ -8,12 +8,14 @@ disable-model-invocation: true
 
 You may delegate work to the local `codex` CLI through [`scripts/codex_run.py`](./scripts/codex_run.py), so Codex's intermediate tool calls, reasoning, and command output stay on disk instead of entering your context window.
 
+The default model to use is `gpt-6.2-astra` with `high` thinking effort. If it is unavailable, ask the user to confirm an alternative model before proceeding.
+
 ## Execution rules
 
 - Run every `codex_run.py` call with `BypassSandbox: true` (Codex needs network access, `~/.codex` auth, and local proxy variables).
 - Invoke the wrapper directly: `python3 ~/.agents/skills/codex-delegate/scripts/codex_run.py ...`. The wrapper locates `codex` and inherits proxy/auth variables automatically, redirects `--json` events and `stderr` to `/tmp/codex-delegate/`, and prints only `session_id`, status, log path, and the final message.
 - Keep `session_id` in your notes for follow-up turns in the same conversation.
-- Set `NotificationTimeoutSeconds` (e.g. `120`–`300`) when delegating non-trivial work so long runs notify cleanly without polling.
+- Set `NotificationTimeoutSeconds` or other similar version of settings that are available to you when delegating non-trivial work so long runs notify cleanly without polling.
 
 ## Commands
 
